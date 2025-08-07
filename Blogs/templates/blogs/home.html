@@ -1,0 +1,11 @@
+{% block content %}
+
+{% for post in posts %}
+  <section>
+    <h2><a href="{% url 'blog-detail' post.id %}">{{ post.title }}</a></h2>
+  </section>
+
+  
+{% endfor %}
+
+{% endblock content %}
